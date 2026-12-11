@@ -1,0 +1,6 @@
+{
+  "url": "http://openwebrx.local:8073/",
+  "ssh": "user@openwebrx.local",
+  "ssh_key": "~/.ssh/id_ed25519",
+  "settings": "/var/lib/openwebrx/settings.json"
+}
