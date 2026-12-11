@@ -24,7 +24,7 @@ Needs Python 3.10 or newer.
 
 ```sh
 python -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt     # Windows: .venv\\Scripts\\python
+.venv/bin/python -m pip install -r requirements.txt     # Windows: .venv\Scripts\python
 cp config.example.json config.json                      # then edit it
 .venv/bin/python sync_profiles.py                       # optional, see below
 ```
@@ -42,7 +42,7 @@ Register it with your MCP client, for example in `claude_desktop_config.json`:
 }
 ```
 
-On Windows use `.venv\\\\Scripts\\\\python.exe` and double the backslashes in JSON.
+On Windows use `.venv\\Scripts\\python.exe` and double the backslashes in JSON.
 
 ## Configuration
 
